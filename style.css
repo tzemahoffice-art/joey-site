@@ -159,14 +159,13 @@ main:focus {
   text-decoration: none;
   color: var(--fg);
 }
-/* A plain round mark rather than an image: no asset to ship, no logo to get
-   wrong, and it still reads as a product rather than a bare document. */
-.brand::before {
-  content: "";
+/* Orel 10/12/2026 (one design everywhere): the logo square, as on the home page -- not the round
+   gradient dot it used to be. logo.png is the plain square with the mark (no name: the name is
+   written right next to it). */
+.brand img {
   width: 1.55rem;
   height: 1.55rem;
-  border-radius: 50%;
-  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  border-radius: 0.4rem;
   flex: none;
 }
 .bar nav { display: flex; flex-wrap: wrap; gap: 0.35rem; min-width: 0; }
